@@ -1,0 +1,105 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  width: screen;
+  background-color: #f8f9fa;
+  position: relative;
+}
+
+.group-right {
+  width: 60vh;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.lyricFinder-text {
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.navbar-arrow {
+  display: none;
+  width: 50%;
+
+  background-color: #faf0e6;
+  color: black;
+  padding: 0.1rem 0.5rem;
+  border-radius: 25px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #faf0e6;
+  background-color: #faf0e6;
+}
+
+/* Hamburger menu styles */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger :hover {
+  background-color: black;
+  border-radius: 5px;
+  border-style: solid;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: #000;
+  transition: all 0.3s ease;
+}
+
+/* Show hamburger menu on smaller screens */
+@media (max-width: 915px) {
+  .lyricFinder-text {
+    display: none;
+  }
+
+  nav {
+    justify-content: space-between;
+  }
+
+  .hamburger {
+    display: flex;
+    align-items: center;
+  }
+
+  .group-right {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: #f8f9fa;
+    flex-direction: column;
+    width: auto;
+    padding: 2rem;
+    display: none;
+    align-items: end;
+    z-index: 100;
+    margin-top: 1rem;
+    border-radius: 10px;
+    margin-right: 0.5rem;
+  }
+
+  .group-right.open {
+    display: flex;
+  }
+
+  .links {
+    font-size: 18px;
+    color: #000;
+    font-weight: bold;
+  }
+
+  .navbar-arrow {
+    display: flex;
+
+    width: auto;
+  }
+}

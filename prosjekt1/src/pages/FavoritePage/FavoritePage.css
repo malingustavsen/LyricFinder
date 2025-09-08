@@ -1,0 +1,60 @@
+.favoritesOverview {
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+  width: screen;
+}
+
+.content {
+  display: flex;
+  gap: 20px;
+  width: screen;
+  margin: 1rem;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .favoritesOverview {
+    margin: auto 2rem;
+    width: screen;
+  }
+}
+
+/* FavoriteCard.module.css */
+.cardContainer {
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+}
+
+.listItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.listItem:hover {
+  background-color: #e0e0e0;
+}
+
+.removeBtn {
+  background-color: #ff6b6b;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.removeBtn:hover {
+  background-color: #ff4757;
+}

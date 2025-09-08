@@ -1,0 +1,189 @@
+.profile-card {
+  background-color: #ffffff;
+  color: #333;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 600px;
+  height: 500px;
+  padding: 25px;
+  display: block;
+  transition:
+    width 0.3s ease,
+    height 0.3s ease;
+}
+
+.profile-picture {
+  background-color: #ece6f0;
+  color: black;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  margin: auto;
+}
+
+.userikon {
+  margin-top: 50px;
+  width: 100px;
+  height: 100px;
+}
+
+.edit-username {
+  justify-content: center;
+  gap: 1rem;
+  display: flex;
+  margin-top: 20px;
+}
+
+.pencil {
+  color: grey;
+  font-size: 30px;
+}
+
+.pencil:hover {
+  color: #333;
+  cursor: pointer;
+}
+
+.username {
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.username-input {
+  background-color: white;
+  border: none;
+  border-radius: 10px;
+  color: #333;
+  font-size: 30px;
+  outline: none;
+  font-weight: bold;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  width: 40%;
+  display: block;
+}
+
+.username-input:focus {
+  background-color: #f2f2f2;
+}
+
+.info-container {
+  display: flex;
+  justify-content: space-between;
+
+  width: 80%;
+  margin-top: 15px;
+  margin-left: 25px;
+  margin-right: 25px;
+}
+
+.searches-info,
+.favorites-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.number-of-searches,
+.favorites-text {
+  font-size: 15px;
+  color: #333;
+  margin: 5px 0;
+}
+
+.number-text {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.heart-icon {
+  margin-top: 5px;
+  width: 24px;
+  height: 24px;
+  color: black;
+}
+
+.heart-button {
+  background-color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .profile-card {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* Center everything vertically */
+    align-items: center;
+    /* Center everything horizontally */
+    text-align: center;
+    /* Ensure text is centered */
+  }
+
+  .profile-picture {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    /* Ensure the profile picture is centered */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .userikon {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .username {
+    font-size: 24px;
+    text-align: center;
+    /* Ensure text is centered */
+  }
+
+  .username-input {
+    width: 80%;
+    font-size: 24px;
+    text-align: center;
+    /* Ensure text input is centered */
+  }
+
+  .info-container {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 20px;
+    justify-content: center;
+    /* Center the container vertically */
+    align-items: center;
+    /* Center the container horizontally */
+  }
+
+  .searches-info,
+  .favorites-info {
+    margin-bottom: 20px;
+    text-align: center;
+    /* Ensure text is centered */
+  }
+
+  .number-of-searches,
+  .favorites-text {
+    font-size: 14px;
+  }
+
+  .number-text {
+    font-size: 20px;
+    text-align: center;
+    /* Center the numbers */
+  }
+
+  .heart-icon {
+    width: 20px;
+    height: 20px;
+  }
+}

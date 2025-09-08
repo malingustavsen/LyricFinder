@@ -1,0 +1,83 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Typescript cache
+*.tsbuildinfo
+
+# Production build
+/build
+/dist
+
+# Mac system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+
+# IDE/Editor specific files
+.vscode/
+.idea/
+
+# Optional NPM/Yarn/Pnpm locks (leave out if you are committed to using one package manager)
+# Comment/uncomment based on your choice
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment variables
+.env
+.env.*.local
+
+# Testing
+coverage/
+*.lcov
+
+# Cache files for both macOS and Windows
+.cache/
+*.log
+*.pid
+*.seed
+
+# Local Netlify folder
+.netlify/
+
+# Parcel-bundler cache (for optional use cases)
+.cache/
+.parcel-cache/
+
+# Storybook
+out/
+.storybook-out/
+
+# Sentry debug information (optional)
+.sentryclirc
+
+# Miscellaneous
+*.swp
+*.swo
+
+# TypeScript declaration files
+*.d.ts
+
+# Local environment specific files
+/.env.local
+/.env.development.local
+/.env.test.local
+/.env.production.local
+
+# macOS file for when using Trash
+.Trash-*
+
+# Windows thumbnail cache files
+Thumbs.db
+
+# Other system-specific files
+.idea/
+*.iml

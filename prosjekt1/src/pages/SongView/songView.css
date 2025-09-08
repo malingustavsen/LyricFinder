@@ -1,0 +1,53 @@
+.song-card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: screen;
+  width: 100%;
+  margin: 4rem auto;
+  position: relative;
+}
+
+.back-button,
+.forward-button,
+.small-screen-forward-button {
+  background: none;
+  border: none;
+  padding: 10px;
+  color: black;
+}
+
+.button-container {
+  margin-right: 2%;
+}
+
+.forward-button {
+  margin-left: 2%;
+}
+
+.small-screen-forward-button {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .song-card-container {
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 0;
+    margin: auto;
+  }
+
+  .back-button,
+  .forward-button {
+    margin: 0.5rem;
+  }
+
+  .forward-button {
+    display: none;
+  }
+
+  .small-screen-forward-button {
+    display: inline-block;
+    margin-left: 1rem;
+  }
+}

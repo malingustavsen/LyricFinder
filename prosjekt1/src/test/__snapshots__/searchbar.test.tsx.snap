@@ -1,0 +1,24 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SearchBar Component > should match snapshot 1`] = `
+<DocumentFragment>
+  <div
+    class="searchBarField "
+  >
+    <form
+      class="searchBar"
+    >
+      <input
+        aria-label="search bar"
+        class="inputsearch"
+        placeholder="Find artist"
+        type="text"
+        value=""
+      />
+    </form>
+    <div
+      class="searchResults "
+    />
+  </div>
+</DocumentFragment>
+`;
